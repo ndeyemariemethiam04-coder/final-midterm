@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Booking.com - Welcome</title>
+  <link rel="stylesheet" href="header.css">
+  <link rel="stylesheet" href="footer.css">
+  <style>
+    body {
+      font-family: 'Poppins', sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #f8fafc;
+    }
+    
+    .welcome-section {
+      padding: 4rem 2rem;
+      text-align: center;
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+    
+    .welcome-section h1 {
+      font-size: 2.5rem;
+      color: #003580;
+      margin-bottom: 1rem;
+    }
+    
+    .welcome-section p {
+      font-size: 1.2rem;
+      color: #666;
+      margin-bottom: 2rem;
+    }
+    
+    .page-links {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 2rem;
+      margin-top: 3rem;
+    }
+    
+    .page-card {
+      background: white;
+      padding: 2rem;
+      border-radius: 12px;
+      box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+      text-decoration: none;
+      color: inherit;
+      transition: transform 0.3s ease;
+    }
+    
+    .page-card:hover {
+      transform: translateY(-5px);
+    }
+    
+    .page-card h3 {
+      color: #003580;
+      margin-bottom: 1rem;
+    }
+  </style>
+</head>
+<body>
+
+  <div id="site-header"></div>
+  
+  <main class="welcome-section">
+    <h1>Bienvenue sur Booking.com</h1>
+    <p>Découvrez nos différentes pages avec le header unique</p>
+    
+    <div class="page-links">
+      <a href="home.html" class="page-card">
+        <h3>🏠 Home</h3>
+        <p>Page d'accueil principale avec recherche d'hôtels</p>
+      </a>
+      
+      <a href="stays.html" class="page-card">
+        <h3>🏨 Stays</h3>
+        <p>Recherche et filtres pour les hébergements</p>
+      </a>
+      
+      <a href="flights.html" class="page-card">
+        <h3>✈️ Flights</h3>
+        <p>Recherche et réservation de vols</p>
+      </a>
+      
+      <a href="bookingreal.html" class="page-card">
+        <h3>🔍 Booking Real</h3>
+        <p>Interface de réservation avancée</p>
+      </a>
+      
+      <a href="bookinginspi.html" class="page-card">
+        <h3>🏛️ Hotel Miranda</h3>
+        <p>Site d'hôtel de luxe avec design élégant</p>
+      </a>
+    </div>
+  </main>
+  
+ 
+  <div id="site-footer"></div>
+  
+  <script src="header.js" ></script>
+  <script src="footer.js" ></script>
+</body>
+</html>

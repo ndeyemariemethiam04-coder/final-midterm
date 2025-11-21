@@ -1,0 +1,251 @@
+
+:root {
+  --booking-blue: #003580;
+  --booking-blue-light: #0071c2;
+  --white: #ffffff;
+}
+
+#site-header {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+#site-header * {
+  box-sizing: border-box;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+}
+
+.booking-header {
+  background: var(--white);
+  color: #333;
+  width: 100%;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.nav-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 1rem;
+}
+
+.main-nav {
+  padding: 0.75rem 0;
+  border-bottom: 1px solid #e0e0e0;
+}
+
+.main-nav .nav-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.booking-logo span {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--white);
+}
+
+.nav-right {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  font-size: 0.9rem;
+}
+
+.currency, .flag {
+  color: var(--white);
+  font-weight: 500;
+}
+
+.help-icon {
+  width: 24px;
+  height: 24px;
+  border: 1px solid #333;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #333;
+  font-weight: bold;
+}
+
+.list-property {
+  color: var(--white);
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.list-property:hover {
+  text-decoration: underline;
+  color: var(--white);
+}
+
+.register-btn, .signin-btn {
+  background: var(--booking-blue);
+  color: var(--white);
+  padding: 0.5rem 1rem;
+  border-radius: 4px;
+  text-decoration: none;
+  font-weight: 500;
+  transition: all 0.2s;
+  border: 1px solid var(--booking-blue);
+}
+
+.register-btn:hover, .signin-btn:hover {
+  background: var(--booking-blue-light);
+}
+
+.secondary-nav {
+  padding: 1rem 0;
+  background: #f5f5f5;
+  border-bottom: 1px solid #e0e0e0;
+}
+
+.nav-items {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.nav-item {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.75rem 1rem;
+  border-radius: 25px;
+  color: #666;
+  text-decoration: none;
+  font-size: 0.9rem;
+  font-weight: 500;
+  transition: all 0.2s;
+  border: 1px solid #ddd;
+  background: var(--white);
+}
+
+.nav-item:hover {
+  background: #e8f0fe;
+  border-color: var(--booking-blue);
+  color: var(--booking-blue);
+}
+
+.nav-item.active {
+  background: var(--booking-blue);
+  color: var(--white);
+  border-color: var(--booking-blue);
+}
+
+.icon-bed::before { content: "🛏"; }
+.icon-plane::before { content: "✈"; }
+.icon-car::before { content: "🚗"; }
+.icon-attraction::before { content: "⭐"; }
+.icon-taxi::before { content: "🚖"; }
+
+.hero-section {
+  padding: 2rem 0 3rem;
+  background: var(--white);
+}
+
+.hero-section h1 {
+  font-size: 2.5rem;
+  font-weight: 700;
+  margin-bottom: 0.5rem;
+  color: #333;
+}
+
+.hero-section p {
+  font-size: 1.1rem;
+  color: #666;
+  margin-bottom: 2rem;
+}
+
+.search-bar {
+  display: flex;
+  background: var(--white);
+  border-radius: 4px;
+  overflow: hidden;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2);
+  max-width: 900px;
+  border: 3px solid #febb02;
+}
+
+.search-field {
+  flex: 1;
+  position: relative;
+}
+
+.search-field input {
+  width: 100%;
+  padding: 1rem;
+  border: none;
+  outline: none;
+  font-size: 0.95rem;
+  color: #333;
+  background: transparent;
+  font-weight: 500;
+}
+
+.search-field input::placeholder {
+  color: #999;
+}
+
+.search-field:not(:last-of-type) {
+  border-right: 1px solid #e0e0e0;
+}
+
+.destination {
+  flex: 1.5;
+}
+
+.dates {
+  flex: 2;
+}
+
+.guests {
+  flex: 2;
+}
+
+.search-btn {
+  background: #0071c2;
+  color: var(--white);
+  border: none;
+  padding: 1rem 2rem;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s;
+  min-width: 120px;
+}
+
+.search-btn:hover {
+  background: #005a9b;
+}
+
+@media (max-width: 768px) {
+  .nav-right {
+    gap: 0.5rem;
+    font-size: 0.8rem;
+  }
+  
+  .nav-items {
+    flex-wrap: wrap;
+    gap: 0.25rem;
+  }
+  
+  .nav-item {
+    padding: 0.5rem 0.75rem;
+    font-size: 0.8rem;
+  }
+  
+  .hero-section h1 {
+    font-size: 2rem;
+  }
+  
+  .search-bar {
+    flex-direction: column;
+  }
+  
+  .search-field:not(:last-of-type) {
+    border-right: none;
+    border-bottom: 1px solid #e0e0e0;
+  }
+}
